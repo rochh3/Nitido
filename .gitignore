@@ -1,0 +1,15 @@
+# Compilados
+dist/
+bin/
+obj/
+*.exe
+*.pdb
+*.zip
+
+# Sistema / editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vs/
+.vscode/
+*.user
